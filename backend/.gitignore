@@ -1,0 +1,16 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Caching
+__pycache__/
+*.py[cod]
+
+# Secrets (Crucial)
+.env
+
+# Model Artifacts & Data
+artifacts/
+*.log
+db.sqlite3

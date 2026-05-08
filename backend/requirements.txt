@@ -1,0 +1,24 @@
+# Web & API
+fastapi
+uvicorn
+python-multipart
+
+# Core ML & Data
+
+tensorflow==2.20.0
+tensorflow-serving-api==2.19.1  
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+xgboost
+
+# Utilities & Visualization
+matplotlib
+pillow
+shap
+pydantic==2.6.4
+cloudinary
+python-dotenv
+imblearn
+dill
